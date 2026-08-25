@@ -10,4 +10,4 @@ def client():
 def test_home_status_code(client):
     """Valida que la ruta principal devuelva HTTP 200 OK localmente."""
     response = client.get('/')
-    assert response.status_code == 404
+    assert response.status_code == 200
