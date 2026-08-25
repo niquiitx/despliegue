@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  api:
+    image: niquiitx/mi-api-flask:latest
+    container_name: api_flask
+    restart: always
+    ports:
+      - "5050:5050"
